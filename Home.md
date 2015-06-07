@@ -1,0 +1,5 @@
+Welcome to the Grouplease Project wiki!
+
+The main objective of this project is to develop a simple form web application using Spring MVC, Hibernate and MySQL.
+
+Some of the source code is taken from the book "Spring in practice" by Willie Wheeler with Joshua White of Manning publisher.
