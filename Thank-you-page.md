@@ -1,0 +1,1 @@
+![Thank you page](https://github.com/nutteen/GroupleaseProject/blob/master/wiki/images/thankyou_page.png)
