@@ -1,0 +1,1 @@
+![Main page](https://github.com/nutteen/GroupleaseProject/blob/master/wiki/images/main_page.png)
