@@ -6,5 +6,5 @@ Some of the source code is taken from the book "Spring in practice" by Willie Wh
 
 There are, currently, 3 pages as follows:
  1. Main page - https://github.com/nutteen/GroupleaseProject/wiki/Main
- 2. Registration page - 
+ 2. Registration page - https://github.com/nutteen/GroupleaseProject/wiki/Registration-form
  3. Thank you page - 
